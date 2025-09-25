@@ -1,0 +1,13 @@
+package com.gzh.venuebookingsystem;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class VenueBookingSystemApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(VenueBookingSystemApplication.class, args);
+    }
+
+}
